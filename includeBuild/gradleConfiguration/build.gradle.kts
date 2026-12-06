@@ -1,6 +1,6 @@
 @Suppress("DSL_SCOPE_VIOLATION")
 plugins {
-    `kotlin-dsl`.version("2.1.7")
+    `kotlin-dsl`
     checkstyle
     alias(gradlePlugins.plugins.ktlint)
     alias(gradlePlugins.plugins.detekt)
